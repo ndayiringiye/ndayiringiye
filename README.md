@@ -51,7 +51,7 @@ I'm a Software Engineer passionate about designing, building, and improving scal
 
 - **LinkedIn:** [David Ndayiringiye](https://linkedin.com/in/ndayiringiye-david-2aa403326/)
 - **Portfolio:** [My Portfolio](https://david-fullstack.netlify.app/)
-- **GitHub:** [Ndayiringiye-david](https://github.com/ndayiringiye)
+- **GitHub:** [ndayiringiye](https://github.com/ndayiringiye)
 
 ---
 
