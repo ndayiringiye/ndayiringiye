@@ -45,7 +45,7 @@ I'm a Software Engineer passionate about designing, building, and improving scal
 - Artificial Intelligence & Machine Learning
 - Database Architecture
 - Software Architecture & Security
-<img width="1536" height="1024" alt="WhatsApp Image 2026-05-01 at 01 36 59" src="https://chatgpt.com/b5cbc4a6-7faa-490f-9b4f-c260ba5df3358" />
+<img width="1536" height="1024" alt="WhatsApp Image 2026-05-01 at 01 36 59" src="https://github.com/user-attachments/assets/c55c4842-48b9-4762-91e4-8f22c7e0d5b8" />
 
 ### 🌐 Let's Connect
 
